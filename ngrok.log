@@ -1,0 +1,23 @@
+t=2026-04-01T11:04:45+0200 lvl=info msg="no configuration paths supplied"
+t=2026-04-01T11:04:45+0200 lvl=info msg="using configuration at default config path" path=/home/diba/.config/ngrok/ngrok.yml
+t=2026-04-01T11:04:45+0200 lvl=info msg="open config file" path=/home/diba/.config/ngrok/ngrok.yml err=nil
+t=2026-04-01T11:04:45+0200 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-04-01T11:04:45+0200 lvl=warn msg="can't bind default web address, trying alternatives" obj=web addr=127.0.0.1:4040
+t=2026-04-01T11:04:45+0200 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4041 allow_hosts=[]
+t=2026-04-01T11:04:45+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-01T11:04:45+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-01T11:04:45+0200 lvl=eror msg="session closing" obj=tunnels.session err="failed to start tunnel: Only paid plans may create endpoints with custom subdomains.\nFailed to create an endpoint with the custom subdomain 'ngrok-free.dev' for the account 'diba1115@student.nstu.edu.bd'.\nThis account is on the 'Free' plan.\n\nUpgrade to a paid plan at: https://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_313\r\n"
+t=2026-04-01T11:04:45+0200 lvl=info msg="received stop request" obj=app stopReq="{err:{Inner:{Inner:0xc000312520}} restart:false}"
+t=2026-04-01T11:04:45+0200 lvl=eror msg="terminating with error" obj=app err="failed to start tunnel: Only paid plans may create endpoints with custom subdomains.\nFailed to create an endpoint with the custom subdomain 'ngrok-free.dev' for the account 'diba1115@student.nstu.edu.bd'.\nThis account is on the 'Free' plan.\n\nUpgrade to a paid plan at: https://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_313\r\n"
+t=2026-04-01T11:04:45+0200 lvl=info msg="accept failed" obj=tunnels.session obj=csess id=189656cdeb16 err="reconnecting session closed"
+t=2026-04-01T11:04:45+0200 lvl=info msg="no more state changes" obj=tunnels.session
+t=2026-04-01T11:04:45+0200 lvl=crit msg="command failed" err="failed to start tunnel: Only paid plans may create endpoints with custom subdomains.\nFailed to create an endpoint with the custom subdomain 'ngrok-free.dev' for the account 'diba1115@student.nstu.edu.bd'.\nThis account is on the 'Free' plan.\n\nUpgrade to a paid plan at: https://dashboard.ngrok.com/billing/choose-a-plan\r\n\r\nERR_NGROK_313\r\n"
+ERROR:  failed to start tunnel: Only paid plans may create endpoints with custom subdomains.
+ERROR:  Failed to create an endpoint with the custom subdomain 'ngrok-free.dev' for the account 'diba1115@student.nstu.edu.bd'.
+ERROR:  This account is on the 'Free' plan.
+ERROR:  
+ERROR:  Upgrade to a paid plan at: https://dashboard.ngrok.com/billing/choose-a-plan
+ERROR:  
+ERROR:  ERR_NGROK_313
+ERROR:  https://ngrok.com/docs/errors/err_ngrok_313
+ERROR:  

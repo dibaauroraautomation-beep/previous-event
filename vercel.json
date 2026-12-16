@@ -1,0 +1,9 @@
+{
+  "buildCommand": "vite build && cp -r api/admin dist/admin",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

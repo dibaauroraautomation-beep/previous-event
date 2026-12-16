@@ -1,0 +1,4 @@
+ERROR:  Error reading configuration file '/home/diba/.config/ngrok/ngrok.yml': YAML parsing error: yaml: unmarshal errors:
+ERROR:    line 2: field authtoken not found in type config.v3yamlConfig
+ERROR:    line 4: field inspect-db-size not found in type config.Agent
+ERROR:    line 6: cannot unmarshal !!map into []config.Endpoint

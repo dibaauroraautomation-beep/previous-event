@@ -1,0 +1,851 @@
+
+  VITE v5.4.21  ready in 95 ms
+
+  ➜  Local:   http://localhost:3004/
+  ➜  Network: http://192.168.170.130:3004/
+5:18:40 PM [vite] vite.config.js changed, restarting server...
+5:18:40 PM [vite] server restarted.
+5:26:11 PM [vite] hmr update /src/App.jsx
+5:26:15 PM [vite] hmr update /src/App.jsx
+5:36:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:36:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:36:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:04 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:07 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:10 PM [vite] page reload api/admin/index.html
+5:37:10 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:12 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:18 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:21 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:24 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:27 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:30 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:38 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:41 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:43 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:45 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:46 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:48 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:49 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:52 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:37:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:04 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:07 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:10 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:12 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:18 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:21 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:24 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:27 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:30 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:33 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:36 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:38 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:39 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:41 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:42 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:44 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:46 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:48 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:49 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:52 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:38:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:04 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:07 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:10 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:12 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:13 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:18 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:21 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:24 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:38 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:41 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:43 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:39:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:04 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:21 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:24 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:52 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:40:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:19 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:22 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:25 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:38 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:41 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:43 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:44 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:46 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:47 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:49 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:52 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:55 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:41:58 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:01 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:05 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:08 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:11 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:12 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:18 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:22 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:25 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:32 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:35 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:38 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:41 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:43 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:45 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:46 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:48 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:49 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:53 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:56 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:42:59 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:02 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:05 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:08 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:11 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:12 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:15 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:18 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:22 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:23 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:25 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:26 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:29 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:33 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:36 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:39 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:42 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:43 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:45 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:46 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:48 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:49 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:53 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:54 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:56 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:57 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:43:59 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:00 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:02 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:03 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:05 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:06 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:08 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:09 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:11 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:13 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:14 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:16 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:17 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:19 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:20 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:22 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:24 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:25 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:27 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:28 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:30 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:31 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:33 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:34 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:36 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:37 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:39 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:40 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:42 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:44 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:45 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:47 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:48 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:50 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:51 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+5:44:53 PM [vite] http proxy error: /api/events
+Error: connect ECONNREFUSED 127.0.0.1:3002
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+Killed

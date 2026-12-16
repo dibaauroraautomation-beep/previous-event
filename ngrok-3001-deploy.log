@@ -1,0 +1,115 @@
+t=2026-04-23T15:32:01+0200 lvl=info msg="no configuration paths supplied"
+t=2026-04-23T15:32:01+0200 lvl=info msg="using configuration at default config path" path=/home/diba/.config/ngrok/ngrok.yml
+t=2026-04-23T15:32:01+0200 lvl=info msg="open config file" path=/home/diba/.config/ngrok/ngrok.yml err=nil
+t=2026-04-23T15:32:01+0200 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-04-23T15:32:01+0200 lvl=warn msg="can't bind default web address, trying alternatives" obj=web addr=127.0.0.1:4040
+t=2026-04-23T15:32:01+0200 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4041 allow_hosts=[]
+t=2026-04-23T15:32:01+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-23T15:32:01+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-23T15:32:01+0200 lvl=info msg="update available" obj=updater
+t=2026-04-23T15:32:01+0200 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:3001 url=https://brooklike-kaila-genuinely.ngrok-free.dev
+t=2026-04-23T15:32:27+0200 lvl=info msg="join connections" obj=join id=768c1192a8fe l=127.0.0.1:3001 r=[2003:d7:b708:3500:cf42:77d3:4b3f:524a]:56392
+t=2026-04-23T15:33:33+0200 lvl=info msg="join connections" obj=join id=c7dcd96db24d l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:33+0200 lvl=info msg="join connections" obj=join id=45769b8287fc l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:33+0200 lvl=info msg="join connections" obj=join id=14c290b0e694 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:34+0200 lvl=info msg="join connections" obj=join id=57e02761b767 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:34+0200 lvl=info msg="join connections" obj=join id=361b07afba79 l=127.0.0.1:3001 r=103.136.106.101:42584
+t=2026-04-23T15:33:35+0200 lvl=info msg="join connections" obj=join id=fdd768c06283 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:38+0200 lvl=info msg="join connections" obj=join id=b58019ae2c98 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:38+0200 lvl=info msg="join connections" obj=join id=c846bd5b08e2 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:38+0200 lvl=info msg="join connections" obj=join id=d026e4293ba0 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:43+0200 lvl=info msg="join connections" obj=join id=eedf75acfb23 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:43+0200 lvl=info msg="join connections" obj=join id=f68028bb95e0 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:51+0200 lvl=info msg="join connections" obj=join id=69920da87321 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:51+0200 lvl=info msg="join connections" obj=join id=8526d73777da l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:54+0200 lvl=info msg="join connections" obj=join id=ead9fc6baf0e l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:55+0200 lvl=info msg="join connections" obj=join id=2594eda69701 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:58+0200 lvl=info msg="join connections" obj=join id=577bee342abc l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:33:58+0200 lvl=info msg="join connections" obj=join id=6c04f53a9f5c l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:01+0200 lvl=info msg="join connections" obj=join id=b97117857050 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:01+0200 lvl=info msg="join connections" obj=join id=e27e318193bb l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:01+0200 lvl=info msg="join connections" obj=join id=5392e56fcaad l=127.0.0.1:3001 r=103.136.106.86:38620
+t=2026-04-23T15:34:03+0200 lvl=info msg="join connections" obj=join id=5edd4a4644ac l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:04+0200 lvl=info msg="join connections" obj=join id=dfea30f8bfa1 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:06+0200 lvl=info msg="join connections" obj=join id=4c0471fafb47 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:07+0200 lvl=info msg="join connections" obj=join id=7b8af78a1217 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:09+0200 lvl=info msg="join connections" obj=join id=b5274f16df50 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:34:10+0200 lvl=info msg="join connections" obj=join id=ba32959ff4e7 l=127.0.0.1:3001 r=103.136.106.81:42578
+t=2026-04-23T15:36:10+0200 lvl=info msg="join connections" obj=join id=c1f3f06f9f52 l=127.0.0.1:3001 r=[2003:d7:b708:3500:cf42:77d3:4b3f:524a]:57030
+t=2026-04-23T15:37:01+0200 lvl=info msg="join connections" obj=join id=e2acc777edc5 l=127.0.0.1:3001 r=[2003:d7:b708:3500:cf42:77d3:4b3f:524a]:46912
+t=2026-04-23T15:37:49+0200 lvl=info msg="join connections" obj=join id=725d6587c4c0 l=127.0.0.1:3001 r=[2003:d7:b708:3500:cf42:77d3:4b3f:524a]:49988
+t=2026-04-23T15:38:40+0200 lvl=info msg="join connections" obj=join id=db11465482a4 l=127.0.0.1:3001 r=[2003:d7:b708:3500:cf42:77d3:4b3f:524a]:38080
+t=2026-04-23T16:07:54+0200 lvl=info msg="join connections" obj=join id=b1747e14d6c4 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:55+0200 lvl=info msg="join connections" obj=join id=dccd1616a893 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:55+0200 lvl=info msg="join connections" obj=join id=4c47ea08b3bf l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:56+0200 lvl=info msg="join connections" obj=join id=fa0fbeb58455 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:56+0200 lvl=info msg="join connections" obj=join id=a14a048f27b2 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:56+0200 lvl=info msg="join connections" obj=join id=a91e87000393 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:56+0200 lvl=info msg="join connections" obj=join id=6ae6c5ab32b3 l=127.0.0.1:3001 r=103.136.106.109:8264
+t=2026-04-23T16:07:57+0200 lvl=info msg="join connections" obj=join id=adc6846bde00 l=127.0.0.1:3001 r=103.136.106.109:8269
+t=2026-04-23T17:47:52+0200 lvl=info msg="join connections" obj=join id=3e178618082c l=127.0.0.1:3001 r=103.136.106.79:41040
+t=2026-04-23T17:47:52+0200 lvl=info msg="join connections" obj=join id=6fc469be455f l=127.0.0.1:3001 r=103.136.106.79:41040
+t=2026-04-23T17:47:52+0200 lvl=info msg="join connections" obj=join id=37a890c35979 l=127.0.0.1:3001 r=103.136.106.87:41050
+t=2026-04-23T17:47:54+0200 lvl=info msg="join connections" obj=join id=97cea637e4e9 l=127.0.0.1:3001 r=103.136.106.68:37164
+t=2026-04-23T21:32:01+0200 lvl=info msg="update available" obj=updater
+t=2026-04-24T03:32:01+0200 lvl=info msg="update available" obj=updater
+t=2026-04-24T04:37:28+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=b355cfea083a clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-24T04:37:28+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-24T04:37:29+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-24T04:37:29+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-24T09:32:02+0200 lvl=info msg="update available" obj=updater
+t=2026-04-24T15:32:02+0200 lvl=info msg="update available" obj=updater
+t=2026-04-24T21:32:02+0200 lvl=info msg="update available" obj=updater
+t=2026-04-25T03:32:02+0200 lvl=info msg="update available" obj=updater
+t=2026-04-25T04:36:09+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=cf6f19504a79 clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-25T04:36:09+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-25T04:36:09+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-25T04:36:09+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-25T09:32:03+0200 lvl=info msg="update available" obj=updater
+t=2026-04-25T15:32:03+0200 lvl=info msg="update available" obj=updater
+t=2026-04-25T21:32:03+0200 lvl=info msg="update available" obj=updater
+t=2026-04-26T03:32:04+0200 lvl=info msg="update available" obj=updater
+t=2026-04-26T04:34:59+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=c1f2c575a942 clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-26T04:34:59+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-26T04:35:00+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-26T04:35:00+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-26T09:32:04+0200 lvl=info msg="update available" obj=updater
+t=2026-04-26T15:32:05+0200 lvl=info msg="update available" obj=updater
+t=2026-04-26T21:32:05+0200 lvl=info msg="update available" obj=updater
+t=2026-04-27T03:32:05+0200 lvl=info msg="update available" obj=updater
+t=2026-04-27T04:33:39+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=6a8372a7907a clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-27T04:33:39+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-27T04:33:40+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-27T04:33:40+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-27T09:32:06+0200 lvl=info msg="update available" obj=updater
+t=2026-04-27T15:32:06+0200 lvl=info msg="update available" obj=updater
+t=2026-04-27T21:32:07+0200 lvl=info msg="update available" obj=updater
+t=2026-04-28T03:32:07+0200 lvl=info msg="update available" obj=updater
+t=2026-04-28T04:32:20+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=3467fa871f7c clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-28T04:32:20+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-28T04:32:20+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-28T04:32:20+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-28T09:32:07+0200 lvl=info msg="update available" obj=updater
+t=2026-04-28T15:32:07+0200 lvl=info msg="update available" obj=updater
+t=2026-04-28T21:32:08+0200 lvl=info msg="update available" obj=updater
+t=2026-04-29T03:32:08+0200 lvl=info msg="update available" obj=updater
+t=2026-04-29T04:31:10+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=a7b7b4d2458b clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-29T04:31:10+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-29T04:31:20+0200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2026-04-29T04:31:29+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-29T04:31:29+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-29T09:32:08+0200 lvl=info msg="update available" obj=updater
+t=2026-04-29T15:32:08+0200 lvl=info msg="update available" obj=updater
+t=2026-04-29T21:32:09+0200 lvl=info msg="update available" obj=updater
+t=2026-04-30T03:32:09+0200 lvl=info msg="update available" obj=updater
+t=2026-04-30T04:30:39+0200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=80d7b543145b clientid=7c3059c12a224099d91899982ec9d620
+t=2026-04-30T04:30:39+0200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=ac28f097eb71 err="session closed"
+t=2026-04-30T04:30:40+0200 lvl=info msg="client session established" obj=tunnels.session
+t=2026-04-30T04:30:40+0200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-04-30T08:00:21+0200 lvl=info msg="received stop request" obj=app stopReq="{err:<nil> restart:false}"
+t=2026-04-30T08:00:21+0200 lvl=info msg="session closing" obj=tunnels.session err=nil
+t=2026-04-30T08:00:21+0200 lvl=info msg="accept failed" obj=tunnels.session obj=csess id=ac28f097eb71 err="reconnecting session closed"
+t=2026-04-30T08:00:21+0200 lvl=info msg="failed to accept connection: Listener closed" obj=tunnels.session clientid=a2dc43fdf65e8a388c4331b6e30deabb
+t=2026-04-30T08:00:21+0200 lvl=warn msg="Stopping forwarder" name=command_line acceptErr="failed to accept connection: Listener closed"
+t=2026-04-30T08:00:21+0200 lvl=warn msg="Error restarting forwarder" name=command_line err="failed to start tunnel: session closed"
+t=2026-04-30T08:00:21+0200 lvl=info msg="no more state changes" obj=tunnels.session

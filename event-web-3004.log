@@ -1,0 +1,20 @@
+
+> event-web@1.0.0 start
+> node dev-runner.mjs
+
+starting api server on :3002 ...
+
+  VITE v5.4.21  ready in 151 ms
+
+  ➜  Local:   http://localhost:3004/
+  ➜  Network: http://192.168.170.130:3004/
+
+> event-web@1.0.0 start
+> node dev-runner.mjs
+
+starting api server on :3002 ...
+
+  VITE v5.4.21  ready in 151 ms
+
+  ➜  Local:   http://localhost:3004/
+  ➜  Network: http://192.168.170.130:3004/
